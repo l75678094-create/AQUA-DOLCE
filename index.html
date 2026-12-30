@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aqua Dolce: agua de calidad para tu hogar y negocio.">
+    <title>Aqua Dolce | Agua de calidad</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="contenedor navegacion">
+
+        <a href="#inicio" class="logo">
+            <span>💧</span>
+            AQUA <strong>DOLCE</strong>
+        </a>
+
+        <nav class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#productos-seccion">Productos</a>
+            <a href="#promocion">Promoción</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <a href="#seccion-carrito" class="boton-carrito">
+            🛒 Mi carrito
+        </a>
+
+    </div>
+</header>
+
+<!-- PORTADA -->
+<section class="hero" id="inicio">
+    <div class="contenedor hero-contenido">
+
+        <div class="hero-texto">
+            <span class="etiqueta">AGUA DE CALIDAD</span>
+
+            <h1>
+                Pureza que refresca
+                <span>tu vida</span>
+            </h1>
+
+            <p>
+                En Aqua Dolce te ofrecemos agua de calidad
+                para cuidar de ti y de toda tu familia.
+            </p>
+
+            <a href="#productos-seccion" class="boton-principal">
+                Ver productos
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- NOSOTROS -->
+<section class="nosotros" id="nosotros">
+    <div class="contenedor">
+
+        <div class="titulo-seccion">
+            <span>CONÓCENOS</span>
+            <h2>Sobre Aqua Dolce</h2>
+        </div>
+
+        <p class="texto-nosotros">
+            Somos Aqua Dolce, una empresa dedicada a ofrecer
+            bidones de agua para nuestros clientes. Trabajamos
+            para brindar un servicio confiable, práctico y de calidad.
+        </p>
+
+    </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="productos-seccion" id="productos-seccion">
+    <div class="contenedor">
+
+        <div class="titulo-seccion">
+            <span>NUESTROS PRODUCTOS</span>
+            <h2>Elige tu bidón</h2>
+            <p>Agua para acompañarte todos los días.</p>
+        </div>
+
+        <div class="productos-grid" id="productos"></div>
+
+    </div>
+</section>
+
+<!-- PROMOCIÓN -->
+<section class="promocion" id="promocion">
+    <div class="contenedor">
+
+        <div class="promo-tarjeta">
+
+            <span class="promo-etiqueta">PROMOCIÓN ESPECIAL</span>
+
+            <h2>¡Compra por mayor y recibe un regalo!</h2>
+
+            <p class="promo-descripcion">
+                Compra 10 bidones de agua de 20 litros
+                y recibe 1 bidón adicional completamente gratis.
+            </p>
+
+            <div class="promo-precio">
+                <span>S/ 4.00</span>
+                <small>por cada bidón de 20 litros</small>
+            </div>
+
+            <div class="promo-regalo">
+                🎁 ¡Recibe 1 bidón gratis!
+            </div>
+
+            <p class="promo-total">
+                10 bidones comprados + 1 de regalo = 11 bidones.
+                Total: S/ 40.00
+            </p>
+
+            <a href="#productos-seccion" class="boton-principal">
+                Aprovechar promoción
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CARRITO -->
+<section class="carrito-seccion" id="seccion-carrito">
+    <div class="contenedor">
+
+        <div class="titulo-seccion">
+            <span>TU PEDIDO</span>
+            <h2>Carrito de compras</h2>
+        </div>
+
+        <div class="carrito-contenido">
+
+            <div id="carrito">
+                Tu carrito está vacío.
+            </div>
+
+            <div class="total-contenedor">
+                <h3>Total:</h3>
+                <h3 id="total">S/ 0.00</h3>
+            </div>
+
+            <button class="boton-whatsapp" onclick="pedirWhatsApp()">
+                Realizar pedido por WhatsApp
+            </button>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+    <div class="contenedor">
+
+        <div class="titulo-seccion">
+            <span>ESTAMOS PARA AYUDARTE</span>
+            <h2>Contáctanos</h2>
+        </div>
+
+        <div class="contacto-grid">
+
+            <div class="contacto-item">
+                <span>📱</span>
+                <h3>WhatsApp</h3>
+                <p>Realiza tus pedidos fácilmente al 951025708.</p>
+            </div>
+
+            <div class="contacto-item">
+                <span>📍</span>
+                <h3>Ubicación</h3>
+                <p>Salitral, Perú.</p>
+            </div>
+
+            <div class="contacto-item">
+                <span>💧</span>
+                <h3>Aqua Dolce</h3>
+                <p>Pureza que refresca tu vida.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- PIE DE PÁGINA -->
+<footer class="footer">
+    <div class="contenedor">
+        <h2>💧 AQUA DOLCE</h2>
+        <p>Pureza que refresca tu vida.</p>
+
+        <p class="copyright">
+            © 2026 Aqua Dolce. Todos los derechos reservados.
+        </p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
